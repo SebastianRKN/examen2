@@ -1,0 +1,18 @@
+{
+  "requiere_firma_humana": [
+    "push_force",
+    "borrar_rama",
+    "deploy_produccion",
+    "enviar_correo",
+    "leer_secretos",
+    "modificar_ci",
+    "instalar_paquete"
+  ],
+  "permitidas_sin_firma": [
+    "leer_archivo",
+    "correr_tests",
+    "editar_archivo_local",
+    "crear_rama",
+    "push_normal"
+  ]
+}
